@@ -8,5 +8,8 @@ To understand virtualization by installing and running Kali Linux in Oracle Virt
 - Created a virtual machine for Kali Linux.
 - Installed and successfully booted Kali Linux.
 
-## Screenshot
-![Kali Linux running in Oracle VirtualBox](images/kali-linux.png)
+## Screenshots
+
+![Virtualization setup](Screenshot%202026-12-05%20105721.png)
+
+![Kali Linux running in VirtualBox](Screenshot%202026-12-05%20113252.png)
