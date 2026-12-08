@@ -1,15 +1,17 @@
 # Amazon S3
 
-## Objective
-To understand object storage and configure an S3 bucket to host a static website.
+Practised the basics of S3 and used a bucket to host a simple HTML page.
 
-## Hands-on Completed
+## What I did
+
 - Created an S3 bucket.
 - Enabled static website hosting.
-- Uploaded a single HTML file (`index.html`) to the bucket root.
+- Uploaded `index.html` to the bucket.
 
-## Live Website
-[Hibi – Everyday, remembered](http://kfcbucket-1.s3-website-us-east-1.amazonaws.com/)
+## Website
+
+[Open the hosted Hibi page](https://kfcbucket-1.s3.us-east-1.amazonaws.com/index.html)
 
 ## Screenshots
-Add screenshots of the S3 bucket, static website hosting configuration, and uploaded `index.html` to the `screenshots/` folder.
+
+Screenshots of the bucket, hosting settings, and uploaded file will be added here.
