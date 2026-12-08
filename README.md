@@ -1,26 +1,20 @@
-# AWS Hands-on
+# AWS Solution Architect – Hands-on
 
-I'm using this repository to keep track of the AWS services I've practised, along with notes and screenshots from each session.
+A practical learning repository documenting my hands-on experience with AWS services and cloud concepts as I work towards understanding AWS Solutions Architecture.
 
-## What I've covered
+## Hands-on Topics
 
-- **[Virtualization](./Virtualization/)** – Virtualization basics and setup.
-- **[Billing and Budgets](./AWS-Billing-and-Budgets/)** – Created two custom budgets and one budget from a template.
-- **[EC2](./EC2/)** – Launched Windows and Linux instances, connected through RDP and PuTTY, hosted a simple HTTP page, and worked with a load balancer.
-- **[S3](./S3/)** – Created a bucket, enabled static website hosting, and uploaded an HTML page.
+| Topic | What I Practised |
+|---|---|
+| [Virtualization](./Virtualization/) | Virtualization concepts and practical setup. |
+| [AWS Billing and Budgets](./AWS-Billing-and-Budgets/) | Created custom budgets and a budget using a template. |
+| [Amazon EC2](./EC2/) | Launched instances, connected to Windows using RDP and Linux using PuTTY (SSH), hosted an HTTP page, and worked with a load balancer. |
+| [Amazon S3](./S3/) | Created a bucket, enabled static website hosting, and uploaded an HTML page. |
 
-## Website
+## Live Demo
 
-[Open the Hibi page hosted on S3](https://kfcbucket-1.s3.us-east-1.amazonaws.com/index.html)
+[Hibi – Everyday, remembered](https://kfcbucket-1.s3.us-east-1.amazonaws.com/index.html)
 
-## Repository layout
+## Purpose
 
-```text
-.
-├── Virtualization/
-├── AWS-Billing-and-Budgets/
-├── EC2/
-└── S3/
-```
-
-I'll add to these folders as I work through more AWS services.
+This repository serves as a record of practical AWS learning, experiments, and progress towards the AWS Solutions Architect role.
